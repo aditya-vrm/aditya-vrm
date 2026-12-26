@@ -26,7 +26,7 @@ I build **production-grade SaaS platforms, on-device machine learning apps, and 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.png" alt="Twilight mountain landscape" width="100%" />
+  <img src="./assets/footer.gif" alt="Twilight mountain landscape" width="100%" />
   <br/><br/>
   <sub><i><b>"Hesitation is defeat."</b></i> — ISSHIN ASHINA</sub>
 </div>
