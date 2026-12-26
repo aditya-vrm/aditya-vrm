@@ -1,105 +1,32 @@
 <div align="center">
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Developer%20%7C%20DevOps%20%7C%20System%20Design&descAlignY=60&descSize=18&descColor=a78bfa"/>
-
-<!-- Typing Animation -->
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=650&lines=Hey+there!+I'm+Aditya+%F0%9F%91%8B;Full-Stack+Software+Developer;Frontend+%7C+Backend+%7C+DevOps+%7C+System+Design;Clean+Code+%7C+Problem+Solver+%7C+DSA+Grinder;Always+Learning%2C+Always+Building+%F0%9F%94%A5" alt="Typing SVG" />
-</a>
+  <img src="./assets/banner.png" alt="Aditya Verma" width="100%" />
 </div>
+
+| **Full-Stack & AI/ML Developer.** Production SaaS, on-device ML, and LLM systems. | [Portfolio](https://aditya-me-two.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aditya-v27) · [LeetCode](https://leetcode.com/u/aditya-vrm/) · [Email](mailto:adityahosir@gmail.com) |
+| :--- | ---: |
+
+I build **production-grade SaaS platforms, on-device machine learning apps, and LLM-powered systems**.
+
+▸ **Google Student Ambassador (Sem 2)** · Google · leading campus workshops and peer learning in AI & cloud  
+▸ **Frontend Developer Intern** · Cognifyz Technologies · Jan – Feb 2026 · 10+ reusable React components, 40% fewer layout inconsistencies across 2 production deployments  
+▸ **Builder** · [Smart AI Supply Chain](https://github.com/aditya-vrm/Smart_AI_Supply_Chain_Project) · demand forecasting SaaS (XGBoost & Random Forest, FastAPI, React, 7-table SQLAlchemy DB)  
+▸ **Builder** · [Bug Root Cause Predictor](https://github.com/aditya-vrm/Error-Debug-App) · 100% offline React Native on-device ML app (~46 KB TF-IDF + Naive Bayes weights, <2 ms inference in TypeScript)  
+▸ **Builder** · [AI Conversational Assistant](https://github.com/aditya-vrm/ChatGPT) ([Live](https://chatgpt-bfup.onrender.com/)) · React 19, Node.js, Gemini AI, Pinecone RAG, RBAC + OAuth, guardrails & evals  
+▸ **Builder** · [aditya.me](https://aditya-me-two.vercel.app/) ([Repo](https://github.com/aditya-vrm/aditya.me)) · interactive 3D developer portfolio with Next.js, Three.js, GSAP & Lenis  
+▸ **Builder** · [Virtual Mouse & Painter](https://github.com/aditya-vrm/Virtual-Mouse-and-Painter) · real-time hand-tracking desktop control with OpenCV & MediaPipe  
+▸ **Freelance** · Shipped client platforms for [GoldenHire](https://www.goldenhire.in/) ([Repo](https://github.com/aditya-vrm/GoldenHire)), [Click1Studio](https://click1-studio.vercel.app/) ([Repo](https://github.com/aditya-vrm/Click1Studio)), [The Royal's](https://the-royal-s.onrender.com/) ([Repo](https://github.com/aditya-vrm/The-Royal-s)), and [Psycho Trader](https://www.pyschotrader.in/) ([Repo](https://github.com/aditya-vrm/Pyscho-trader))  
+▸ **4th Place** · Inno-8-thon · Team Leader & Full-Stack Developer  
+▸ **College Round Qualifier** · Smart India Hackathon 2025 · led 5-member team building a MERN URL Detection System (85%+ accuracy)  
+▸ **Built** · [HackSprint](https://hacksprint-ashy.vercel.app/) ([Repo](https://github.com/aditya-vrm/Hacksprint)) · Sheryians Hackathon  
 
 ---
 
-<!-- About Me -->
-<img align="right" alt="Coding" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+**Stack** — `TypeScript` · `Python` · `C++` · `React 19` · `Next.js` · `React Native` · `Three.js` · `FastAPI` · `Node.js` · `Express` · `MongoDB` · `SQLite` · `Scikit-Learn` · `XGBoost` · `Pinecone` · `Docker` · `AWS` · `Linux`
 
-### 🧑‍💻 About Me
-
-```javascript
-const aditya = {
-  role      : "Full-Stack Software Developer",
-  stack     : ["Frontend", "Backend", "DevOps", "System Design"],
-  focus     : ["Full-Stack Web Apps", "DSA", "Scalable Systems"],
-  building  : "🔥 Social Media Platform (MERN)",
-  learning  : ["Advanced System Design", "Cloud & DevOps"],
-  toolkit   : ["Git & GitHub", "CI/CD", "Docker"],
-  hobbies   : ["Coding", "Problem Solving", "Open Source"],
-  funFact   : "I debug with console.log and I'm not ashamed 😄"
-};
-```
-
-- 💻 **Full-Stack Software Developer** — building end-to-end web applications
-- 🔥 Currently building a **Full-Stack Social Media App** with MERN
-- 🧠 Strong foundation in **DSA**, **System Design**, and **Version Control**
-- ⚙️ Comfortable across **Frontend**, **Backend**, and **DevOps** workflows
-- 💡 Passionate about writing **clean, scalable code**
-- 🌱 Always learning, always shipping
-
-<br clear="right"/>
-
----
-
-<!-- Tech Stack -->
-## 🛠️ Tech Stack & Tools
+<br/>
 
 <div align="center">
-
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind&theme=dark" />
-
-### ⚙️ Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-
-### 🚀 DevOps & Deployment
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,vercel&theme=dark" />
-
-### 🔧 Tools & Platforms
-<img src="https://skillicons.dev/icons?i=vscode,postman,github&theme=dark" />
-
-</div>
-
----
-
-## 🧩 Core Skills
-
-<div align="center">
-
-| Frontend | Backend | DevOps & Tools | Fundamentals |
-|---|---|---|---|
-| React.js | Node.js | Git & GitHub | Data Structures & Algorithms |
-| JavaScript (ES6+) | Express.js | Docker | System Design |
-| HTML5 / CSS3 | MongoDB | CI/CD Basics | Problem Solving |
-| Tailwind CSS | REST APIs | Linux / Shell | Clean Code Practices |
-
-</div>
-
----
-
-<!-- Dev Quote -->
-## 💭 Dev Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</div>
-
----
-
-<!-- Connect -->
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-v27)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityahosir@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-
-</div>
-
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn"/>
-
-<div align="center">
-  <sub>⭐ <strong>Building real-world projects and improving every day.</strong> ⭐</sub><br/>
-  <sub>Made with ❤️ and lots of ☕ by Aditya</sub>
+  <img src="./assets/footer.png" alt="Twilight mountain landscape" width="100%" />
+  <br/><br/>
+  <sub><i><b>"Hesitation is defeat."</b></i> — ISSHIN ASHINA</sub>
 </div>
